@@ -4,7 +4,7 @@ title: Layer Up! Privacy Policy
 
 # Layer Up! Privacy Policy
 
-*Effective date: 30 December 2026*
+*Effective date: 31 December 2026*
 
 [Türkçe metin aşağıdadır.](#layer-up-gizlilik-politikası) · [Delete your account](delete-account)
 
@@ -97,21 +97,22 @@ As the seller, I can see a list of orders in Google Play's own tools, for exampl
 ## Advertising (Google AdMob)
 
 The game offers rewarded video ads provided by Google AdMob, for example to shorten a print. An ad plays
-only when you choose it, but the game contacts Google beforehand to check whether consent is needed and to
-have an ad ready. If you have bought Pro, no ads are loaded or shown.
+only when you choose it, but the game contacts Google beforehand to check the ad settings and to have an
+ad ready. If you have bought Pro, no ads are loaded or shown.
 
-To serve, personalise (where allowed) and measure ads and to prevent fraud, the Google Mobile Ads SDK
-may collect:
+The game does not ask your age. Instead, it asks Google to treat every ad request as if it came from a
+child: ads are not personalised, the Android advertising ID is not sent with ad requests, and only ads rated
+suitable for general audiences are requested.
 
-- device identifiers such as the Android advertising ID;
+To serve and measure ads and to prevent fraud, the Google Mobile Ads SDK may collect:
+
+- device identifiers such as the app set ID;
 - IP address and the approximate location derived from it;
 - information about the device, the game and your interactions with ads;
 - diagnostic data such as crash and performance logs.
 
-In the European Economic Area, the United Kingdom and Switzerland the game asks for your consent
-through Google's consent form before personalised ads are shown. Where this choice applies to you, you can
-change it at any time in **Settings → Ad consent**. You can also reset or delete your advertising ID in
-your phone's settings.
+Because ads are not personalised, the game does not show an ad consent form. You can reset or delete your
+advertising ID in your phone's settings at any time.
 
 Google's use of this data is described in
 [Google's Privacy Policy](https://policies.google.com/privacy) and
@@ -142,7 +143,8 @@ correction or deletion. Write to me at the address below.
 - **Google Play billing**: for purchases.
 - **Notifications**: to tell you about your shop. On Android 13 and later you are asked first.
 - **Run at startup**: to plan the notifications again after the phone restarts.
-- **Advertising ID and Android's ad services**: used by the ad library as described above.
+- **Advertising ID and Android's ad services**: requested by the ad library; the game's ad requests are sent
+  without the advertising ID, as described above.
 - **Keeping the phone awake and foreground service**: added by the libraries the game uses.
 
 The game does not ask for access to your location, camera, microphone, contacts or files.
@@ -164,7 +166,7 @@ Questions about this policy: **mehmetsinanerkan@gmail.com**
 
 # Layer Up! Gizlilik Politikası
 
-*Yürürlük tarihi: 30 Aralık 2026*
+*Yürürlük tarihi: 31 Aralık 2026*
 
 [Hesabını sil](delete-account#layer-up-hesabını-sil)
 
@@ -258,21 +260,22 @@ Satıcı olarak, örneğin iadeler için, siparişlerin listesini Google Play'in
 ## Reklamlar (Google AdMob)
 
 Oyun, Google AdMob tarafından sağlanan ödüllü video reklamlar sunar; örneğin bir baskıyı kısaltmak için.
-Reklam yalnızca siz seçtiğinizde oynar; ancak oyun, onay gerekip gerekmediğini öğrenmek ve bir reklamı
+Reklam yalnızca siz seçtiğinizde oynar; ancak oyun, reklam ayarlarını öğrenmek ve bir reklamı
 hazır tutmak için önceden Google'a bağlanır. Pro satın aldıysanız reklam yüklenmez ve gösterilmez.
 
-Reklamları göstermek, (izin verilen yerlerde) kişiselleştirmek, ölçmek ve sahtekârlığı önlemek için
-Google Mobile Ads SDK şunları toplayabilir:
+Oyun yaşınızı sormaz. Bunun yerine Google'dan her reklam isteğini bir çocuktan gelmiş gibi ele almasını
+ister: reklamlar kişiselleştirilmez, Android reklam kimliği reklam istekleriyle gönderilmez ve yalnızca genel
+izleyiciye uygun reklamlar istenir.
 
-- Android reklam kimliği gibi cihaz tanımlayıcıları;
+Reklamları göstermek, ölçmek ve sahtekârlığı önlemek için Google Mobile Ads SDK şunları toplayabilir:
+
+- uygulama grubu kimliği (app set ID) gibi cihaz tanımlayıcıları;
 - IP adresi ve ondan türetilen yaklaşık konum;
 - cihaz, oyun ve reklamlarla etkileşimleriniz hakkında bilgiler;
 - çökme ve performans kayıtları gibi tanılama verileri.
 
-Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de oyun, kişiselleştirilmiş reklamlar gösterilmeden
-önce Google'ın izin formuyla onayınızı ister. Bu seçim sizin için geçerliyse istediğiniz zaman
-**Ayarlar → Reklam izni** bölümünden değiştirebilirsiniz. Reklam kimliğinizi telefonunuzun ayarlarından
-sıfırlayabilir veya silebilirsiniz.
+Reklamlar kişiselleştirilmediği için oyun reklam izni formu göstermez. Reklam kimliğinizi istediğiniz zaman
+telefonunuzun ayarlarından sıfırlayabilir veya silebilirsiniz.
 
 Google'ın bu verileri nasıl kullandığı
 [Google Gizlilik Politikası](https://policies.google.com/privacy?hl=tr) ve
